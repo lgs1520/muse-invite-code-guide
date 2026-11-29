@@ -5,7 +5,7 @@ How Muse invite codes work, how to redeem one, where to find your own code, and 
 **Short answer.** A Muse invite code is a 6-character code every Muse user can share. When a new user redeems a code inside the Muse app within 48 hours of signing up, **both sides receive 1 billion Muse tokens** — the person redeeming and the code's owner. Each account can redeem only one code, ever. Meta's own posts have put a code's capacity at both 20 and up to 30 redemptions depending on rollout, so treat any exact figure as current copy, not a promise — the app is the final word. *(Rules checked 2026-11-07.)*
 
 **Need a code right now?** Claim one free from the community pool:
-👉 https://muse300.com/
+👉 https://muse300.com/?src=github
 
 **Pool status (2026-11-09):** 166 codes listed · 43 claimed so far · 8 reported filled. Live numbers: https://muse300.com/api/stats
 
@@ -40,19 +40,19 @@ So one invite bonus (1B, never expires) ≈ **10 weeks of the Free plan's quota,
 - **Mobile app:** Settings → Redeem invite code
 - **Web:** Settings → General → Usage → Redeem invite code
 
-Step-by-step: [How to redeem a Muse invite code](https://muse300.com/redeem/)
+Step-by-step: [How to redeem a Muse invite code](https://muse300.com/redeem/?src=github)
 
 ## Where to find your own code
 
-Open Muse and check the Earn / Invite section — your code and how many uses you have left are shown there. Full walkthrough: [Find and share your Muse invite code](https://muse300.com/find-your-code/)
+Open Muse and check the Earn / Invite section — your code and how many uses you have left are shown there. Full walkthrough: [Find and share your Muse invite code](https://muse300.com/find-your-code/?src=github)
 
-Got a code that isn't full yet? You can register it with the pool so other new users can fill it for you: [Fill up your code](https://muse300.com/fill-up/)
+Got a code that isn't full yet? You can register it with the pool so other new users can fill it for you: [Fill up your code](https://muse300.com/fill-up/?src=github)
 
 ## Code not working?
 
 The usual causes: the code already hit its cap, your account is past the 48-hour window, or your account already redeemed a code once. There is no official way to check a code without trying it — the redeem result inside the app is the only verdict.
 
-Full troubleshooting list: [Muse invite code not working](https://muse300.com/not-working/)
+Full troubleshooting list: [Muse invite code not working](https://muse300.com/not-working/?src=github)
 
 If a pooled code fails, just claim a different one — codes that keep failing get flagged and paused automatically.
 
@@ -71,10 +71,10 @@ The pool at muse300.com lists live community codes (166 listed as of 2026-11-09)
 Meta's own posts have said both 20 and up to 30, depending on rollout. The app is the final word.
 
 **My Muse invite code is not working — what should I do?**
-Check the 48-hour window first, then whether your account already redeemed once, then try a different code. Full list: [not working](https://muse300.com/not-working/).
+Check the 48-hour window first, then whether your account already redeemed once, then try a different code. Full list: [not working](https://muse300.com/not-working/?src=github).
 
 **Is there a Muse invite code pool?**
-Yes — community pools collect codes that owners share for strangers to redeem. This guide is maintained alongside one: https://muse300.com/
+Yes — community pools collect codes that owners share for strangers to redeem. This guide is maintained alongside one: https://muse300.com/?src=github
 
 **What is Muse by Meta?**
 Muse is Meta's personal AI agent (launched September 2026): it runs tasks for you in a secure cloud computer, connects your apps, and remembers context across conversations. The invite codes above are for this Muse — not for any developer tool of a similar name.
@@ -149,7 +149,7 @@ The mechanism is real and built into the app. A code itself is just a string —
    Asked to order two refrigerator filters, Muse nearly checked out at $150 for the pair — a quick search finds them for about $20. Agents don't always price-check; glance at the cart before you approve a big order.
    Original post: https://x.com/sagupta_nyc/status/2111470786275897493 (Saurabh Gupta, 2026-10-18)
 
-More community guides and the pool itself: https://muse300.com/
+More community guides and the pool itself: https://muse300.com/?src=github
 
 ## Honesty note
 
